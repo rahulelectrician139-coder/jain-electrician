@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jain Electrician Indore</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f1f5f9;color:#222}
+header{background:#082b59;color:white;text-align:center;padding:25px}
+section{background:white;margin:15px;padding:18px;border-radius:12px}
+h2{color:#082b59}
+.btn{display:block;text-align:center;background:#087c39;color:white;padding:14px;margin:12px 0;border-radius:10px;text-decoration:none;font-weight:bold}
+img{width:100%;border-radius:10px}
+li{padding:7px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Jain Electrician Indore</h1>
+<p>इलेक्ट्रिकल सर्विस • वायरिंग • फिटिंग • रिपेयर</p>
+</header>
+
+<section>
+<h2>हमारी सेवाएँ</h2>
+<ul>
+<li>घर और ऑफिस वायरिंग</li>
+<li>पंखा फिटिंग</li>
+<li>LED लाइट फिटिंग</li>
+<li>मॉड्यूलर स्विच फिटिंग</li>
+<li>MCB और DB फिटिंग</li>
+<li>इंडस्ट्रियल इलेक्ट्रिकल कार्य</li>
+<li>इलेक्ट्रिकल रिपेयर</li>
+</ul>
+</section>
+
+<section>
+<h2>सेवा रेट</h2>
+<p>घर की वायरिंग - ₹25 से प्रति पॉइंट</p>
+<p>पंखा फिटिंग - ₹250 से</p>
+<p>LED फिटिंग - ₹100 से</p>
+<p>मॉड्यूलर फिटिंग - ₹100 से</p>
+<p>MCB फिटिंग - ₹250 से</p>
+<p>ऑफिस वायरिंग - संपर्क करें</p>
+<p><small>ये शुरुआती उदाहरण रेट हैं, वास्तविक कीमत काम के अनुसार होगी।</small></p>
+</section>
+
+<section>
+<h2>इलेक्ट्रिकल सामान</h2>
+<p>LED बल्ब, पंखे, स्विच, सॉकेट, MCB, DB बॉक्स, वायर, केबल, मॉड्यूलर स्विच, LED पैनल</p>
+</section>
+
+<section>
+<h2>हमारे कार्य</h2>
+<img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800" alt="इलेक्ट्रिकल कार्य">
+<p>इलेक्ट्रिकल इंस्टॉलेशन</p>
+</section>
+
+<section>
+<h2>बुकिंग और संपर्क</h2>
+<a class="btn" href="tel:9753336780">📞 कॉल करें 9753336780</a>
+<a class="btn" href="https://wa.me/919753336780">WhatsApp बुकिंग</a>
+<a class="btn" href="https://wa.me/918349817339">दूसरा WhatsApp नंबर</a>
+</section>
+
+<section>
+<h2>काम बुक करें</h2>
+<input id="naam" placeholder="आपका नाम" style="width:95%;padding:12px">
+<br><br>
+<input id="mobile" placeholder="मोबाइल नंबर" style="width:95%;padding:12px">
+<br><br>
+<textarea id="kaam" placeholder="कौन सा काम करवाना है?" style="width:95%;padding:12px"></textarea>
+<br><br>
+<button onclick="book()" style="padding:14px;background:green;color:white;border:0;border-radius:10px;width:100%">WhatsApp पर बुक करें</button>
+</section>
+
+<footer style="text-align:center;padding:20px">
+<p>Jain Electrician Indore</p>
+</footer>
+
+<script>
+function book(){
+let n=document.getElementById('naam').value;
+let m=document.getElementById('mobile').value;
+let k=document.getElementById('kaam').value;
+let msg="नाम: "+n+"\nमोबाइल: "+m+"\nकाम: "+k;
+window.open("https://wa.me/919753336780?text="+encodeURIComponent(msg));
+}
+</script>
+
+</body>
+</html>
